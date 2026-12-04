@@ -1,5 +1,45 @@
 [
  {
+  "id": "yt_3MdAHYQcV-A",
+  "name": "Aiskrim Malaysia 3 Perisa | Satu Adunan, Tak Perlu Masak",
+  "creator": "Che Nom",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=3MdAHYQcV-A",
+  "img": "https://i.ytimg.com/vi/3MdAHYQcV-A/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Nom di YouTube",
+  "category": "Lauk Lain",
+  "summary": "Aiskrim Malaysia 3 perisa 🍦 Satu adunan asas boleh buat Oreo, strawberi dan coklat malt. Tak perlu masak pun. Tinggalkan ruang kat atas plastik supaya senang nak ikat.\n\nB…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Lauk Lain",
+  "views": 7671,
+  "published": "2026-12-03",
+  "source": "Saluran YouTube Che Nom",
+  "ingredientList": [
+   "susu cair — 600 ml",
+   "susu full cream — 300 ml",
+   "whipping cream — 240 ml",
+   "susu pekat manis — 240 ml",
+   "gula halus — 50 g",
+   "esen vanila — 1 sudu kecil",
+   "bekas — 3",
+   "Oreo — Ketuk kasar — 5 6 keping Oreo atau Cream-O. Masukkan biskut dalam plastik aiskrim, k"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 475,
+   "karbo": "38g",
+   "protein": "28g",
+   "lemak": "23g"
+  },
+  "calories": "≈ 475 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_fv_YWDAcr9Q",
   "name": "Sambal Ikan Bilis Pecah Minyak | Resipi Che Nom",
   "creator": "Che Nom",
@@ -81,44 +121,6 @@
    "lemak": "21g"
   },
   "calories": "≈ 545 kcal sehidangan",
-  "mood": [
-   "light"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_2Bl2-Uk-nwU",
-  "name": "KOLE KACANG MANI’S CAP BURUNG MERPATI PILIHAN TERBAIK!!!",
-  "creator": "Ummi Atiyah Atif's Kitchen",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=2Bl2-Uk-nwU",
-  "img": "https://i.ytimg.com/vi/2Bl2-Uk-nwU/hqdefault.jpg",
-  "credit": "Thumbnail video: Ummi Atiyah Atif's Kitchen di YouTube",
-  "category": "Lauk Lain",
-  "summary": "#kolekacangcapburungmerpati\n#kolekacanglemakmanis\n#caramasakkolekacangsimple\n#resepikolekacang\n#ummiatiyahatifkitchen\n\nBAHAN² TAHI MINYAK👇🏻\n4 cwn santan pekat\n1/2 sk gara…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Lauk Lain",
-  "views": 1729,
-  "published": "2026-02-28",
-  "source": "Saluran YouTube Ummi Atiyah Atif's Kitchen",
-  "ingredientList": [
-   "cwn tepung kacang hijau goreng cap burung merpati — 2",
-   "cwn santan pekat — 2",
-   "cwn air panas — 5",
-   "sk garam — 1",
-   "https://s.shopee.com.my/ — 70 F1SSk21g",
-   "https://vt.tiktok.com/ZS — 9 etvm2jUHDn-wkgYt/"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 251,
-   "karbo": "45g",
-   "protein": "7g",
-   "lemak": "12g"
-  },
-  "calories": "≈ 251 kcal sehidangan",
   "mood": [
    "light"
   ],
@@ -309,6 +311,44 @@
   "emoji": "🎥"
  },
  {
+  "id": "yt_2Bl2-Uk-nwU",
+  "name": "KOLE KACANG MANI’S CAP BURUNG MERPATI PILIHAN TERBAIK!!!",
+  "creator": "Ummi Atiyah Atif's Kitchen",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=2Bl2-Uk-nwU",
+  "img": "https://i.ytimg.com/vi/2Bl2-Uk-nwU/hqdefault.jpg",
+  "credit": "Thumbnail video: Ummi Atiyah Atif's Kitchen di YouTube",
+  "category": "Lauk Lain",
+  "summary": "#kolekacangcapburungmerpati\n#kolekacanglemakmanis\n#caramasakkolekacangsimple\n#resepikolekacang\n#ummiatiyahatifkitchen\n\nBAHAN² TAHI MINYAK👇🏻\n4 cwn santan pekat\n1/2 sk gara…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Lauk Lain",
+  "views": 1729,
+  "published": "2026-02-28",
+  "source": "Saluran YouTube Ummi Atiyah Atif's Kitchen",
+  "ingredientList": [
+   "cwn tepung kacang hijau goreng cap burung merpati — 2",
+   "cwn santan pekat — 2",
+   "cwn air panas — 5",
+   "sk garam — 1",
+   "https://s.shopee.com.my/ — 70 F1SSk21g",
+   "https://vt.tiktok.com/ZS — 9 etvm2jUHDn-wkgYt/"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 251,
+   "karbo": "45g",
+   "protein": "7g",
+   "lemak": "12g"
+  },
+  "calories": "≈ 251 kcal sehidangan",
+  "mood": [
+   "light"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_WqHHtyBz_uU",
   "name": "Cucur Jagung",
   "creator": "Che Nom",
@@ -398,49 +438,6 @@
   "calories": "≈ 414 kcal sehidangan",
   "mood": [
    "light"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_5wvZ0EiR3qM",
-  "name": "Udang Masak Lemak Cili Api | Kuah Tak Pecah Minyak, Udang Lembut & Juicy",
-  "creator": "Che Nom",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=5wvZ0EiR3qM",
-  "img": "https://i.ytimg.com/vi/5wvZ0EiR3qM/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Nom di YouTube",
-  "category": "Lauk Lain",
-  "summary": "Udang masak lemak cili api nampak mudah, tapi selalu juga kuah pecah minyak, cili padi berbau mentah atau udang jadi keras. Dalam video ni Che Nom tunjuk cara reneh bahan…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Lauk Lain",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Nom",
-  "ingredientList": [
-   "About — 10 fresh prawns, medium-large",
-   "6 shallots — 5",
-   "garlic cloves — 3",
-   "knobs fresh turmeric, peeled — 3",
-   "15 red and green bird's eye chillies — 10",
-   "Long beans, cut into — 3 cm lengths",
-   "lemongrass stalk, halved and bruised — 1",
-   "turmeric leaf, finely shredded — 1",
-   "2 pieces asam gelugor — 1",
-   "s water — 2 cup",
-   "small carton coconut milk — 1"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 431,
-   "karbo": "34g",
-   "protein": "25g",
-   "lemak": "21g"
-  },
-  "calories": "≈ 431 kcal sehidangan",
-  "mood": [
-   "hungry"
   ],
   "ingredients": [],
   "emoji": "🎥"
@@ -572,6 +569,49 @@
   "emoji": "🎥"
  },
  {
+  "id": "yt_5wvZ0EiR3qM",
+  "name": "Udang Masak Lemak Cili Api | Kuah Tak Pecah Minyak, Udang Lembut & Juicy",
+  "creator": "Che Nom",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=5wvZ0EiR3qM",
+  "img": "https://i.ytimg.com/vi/5wvZ0EiR3qM/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Nom di YouTube",
+  "category": "Lauk Lain",
+  "summary": "Udang masak lemak cili api nampak mudah, tapi selalu juga kuah pecah minyak, cili padi berbau mentah atau udang jadi keras. Dalam video ni Che Nom tunjuk cara reneh bahan…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Lauk Lain",
+  "views": null,
+  "published": "",
+  "source": "Saluran YouTube Che Nom",
+  "ingredientList": [
+   "About — 10 fresh prawns, medium-large",
+   "6 shallots — 5",
+   "garlic cloves — 3",
+   "knobs fresh turmeric, peeled — 3",
+   "15 red and green bird's eye chillies — 10",
+   "Long beans, cut into — 3 cm lengths",
+   "lemongrass stalk, halved and bruised — 1",
+   "turmeric leaf, finely shredded — 1",
+   "2 pieces asam gelugor — 1",
+   "s water — 2 cup",
+   "small carton coconut milk — 1"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 431,
+   "karbo": "34g",
+   "protein": "25g",
+   "lemak": "21g"
+  },
+  "calories": "≈ 431 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_O77gLV8-lJc",
   "name": "Cucur Bilis Rangup Tanpa Gluten | Resepi Che Nom",
   "creator": "Che Nom",
@@ -665,50 +705,6 @@
   "calories": "≈ 366 kcal sehidangan",
   "mood": [
    "light"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_8HG59vYxSkQ",
-  "name": "Tauhu Goreng Crispy Bersarang | Cicah Sambal Kicap Pedas",
-  "creator": "Che Nom",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=8HG59vYxSkQ",
-  "img": "https://i.ytimg.com/vi/8HG59vYxSkQ/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Nom di YouTube",
-  "category": "Lauk Lain",
-  "summary": "Tauhu goreng crispy ni rangup bersarang di luar, tapi isi dalamnya masih lembut. Rahsianya pada bancuhan tepung yang cair macam air, dituang sikit demi sikit keliling tau…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Lauk Lain",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Nom",
-  "ingredientList": [
-   "blocks firm tofu — 4",
-   "plain flour — 3 tbsp",
-   "cornflour — 2 tbsp",
-   "Cukup Rasa seasoning powder — 1 tsp",
-   "baking powder — 1 tsp",
-   "½ cups water — 1",
-   "large green chillies — 2",
-   "10 bird's eye chillies — 8",
-   "shallots — 3",
-   "3 garlic cloves — 2",
-   "sugar — 1 tbsp",
-   "Plenty of cooking oil — 175 180°C"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 460,
-   "karbo": "36g",
-   "protein": "27g",
-   "lemak": "23g"
-  },
-  "calories": "≈ 460 kcal sehidangan",
-  "mood": [
-   "hungry"
   ],
   "ingredients": [],
   "emoji": "🎥"
@@ -876,6 +872,50 @@
   "emoji": "🎥"
  },
  {
+  "id": "yt_8HG59vYxSkQ",
+  "name": "Tauhu Goreng Crispy Bersarang | Cicah Sambal Kicap Pedas",
+  "creator": "Che Nom",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=8HG59vYxSkQ",
+  "img": "https://i.ytimg.com/vi/8HG59vYxSkQ/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Nom di YouTube",
+  "category": "Lauk Lain",
+  "summary": "Tauhu goreng crispy ni rangup bersarang di luar, tapi isi dalamnya masih lembut. Rahsianya pada bancuhan tepung yang cair macam air, dituang sikit demi sikit keliling tau…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Lauk Lain",
+  "views": null,
+  "published": "",
+  "source": "Saluran YouTube Che Nom",
+  "ingredientList": [
+   "blocks firm tofu — 4",
+   "plain flour — 3 tbsp",
+   "cornflour — 2 tbsp",
+   "Cukup Rasa seasoning powder — 1 tsp",
+   "baking powder — 1 tsp",
+   "½ cups water — 1",
+   "large green chillies — 2",
+   "10 bird's eye chillies — 8",
+   "shallots — 3",
+   "3 garlic cloves — 2",
+   "sugar — 1 tbsp",
+   "Plenty of cooking oil — 175 180°C"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 460,
+   "karbo": "36g",
+   "protein": "27g",
+   "lemak": "23g"
+  },
+  "calories": "≈ 460 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_eCgpz5dbMz4",
   "name": "Cekodok Pisang Bulat & Rangup Tanpa Penaik #shorts",
   "creator": "Che Nom",
@@ -971,40 +1011,6 @@
   "calories": "≈ 584 kcal sehidangan",
   "mood": [
    "light"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_nOn4xPpzEY0",
-  "name": "Episod 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitchen",
-  "creator": "Che Sayang Kitchen",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=nOn4xPpzEY0",
-  "img": "https://i.ytimg.com/vi/nOn4xPpzEY0/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Sayang Kitchen di YouTube",
-  "category": "Lauk Lain",
-  "summary": "Episod 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitchen\n\nResepi penuh;\n- roti\n- Sardin D’Era Pouch\n- Hirisan bawang holland dan bawang putih\n- Hiri…",
-  "time": 5,
-  "difficulty": "Mudah",
-  "type": "Lauk Lain",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Sayang Kitchen",
-  "ingredientList": [
-   "Episod — 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitche",
-   "mayonis — 2 sudu besar"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 300,
-   "karbo": "24g",
-   "protein": "18g",
-   "lemak": "15g"
-  },
-  "calories": "≈ 300 kcal sehidangan",
-  "mood": [
-   "hungry"
   ],
   "ingredients": [],
   "emoji": "🎥"
@@ -1138,6 +1144,40 @@
   "emoji": "🎥"
  },
  {
+  "id": "yt_nOn4xPpzEY0",
+  "name": "Episod 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitchen",
+  "creator": "Che Sayang Kitchen",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=nOn4xPpzEY0",
+  "img": "https://i.ytimg.com/vi/nOn4xPpzEY0/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Sayang Kitchen di YouTube",
+  "category": "Lauk Lain",
+  "summary": "Episod 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitchen\n\nResepi penuh;\n- roti\n- Sardin D’Era Pouch\n- Hirisan bawang holland dan bawang putih\n- Hiri…",
+  "time": 5,
+  "difficulty": "Mudah",
+  "type": "Lauk Lain",
+  "views": null,
+  "published": "",
+  "source": "Saluran YouTube Che Sayang Kitchen",
+  "ingredientList": [
+   "Episod — 522 | Resepi Roti Sardine Roll | 2 Minit 1 Resepi by Che Sayang Kitche",
+   "mayonis — 2 sudu besar"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 300,
+   "karbo": "24g",
+   "protein": "18g",
+   "lemak": "15g"
+  },
+  "calories": "≈ 300 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_AfiIAqFfLS4",
   "name": "Keropok Lekor Homemade | Rahsia Supaya Tak Keras & Tak Liat",
   "creator": "Che Nom",
@@ -1238,48 +1278,6 @@
   "calories": "≈ 575 kcal sehidangan",
   "mood": [
    "light"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_QtZdhcFSaVY",
-  "name": "Telur Masak Kicap Gaya Makcik Kantin | Tepi Rangup Berenda, Kuning Cair",
-  "creator": "Che Nom",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=QtZdhcFSaVY",
-  "img": "https://i.ytimg.com/vi/QtZdhcFSaVY/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Nom di YouTube",
-  "category": "Lauk Lain",
-  "summary": "Hari ni Che Nom kongsi resepi telur masak kicap. Telur digoreng gaya makcik kantin dalam minyak banyak yang panas berasap, jadi tepinya rangup berenda tapi kuning dalam m…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Lauk Lain",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Nom",
-  "ingredientList": [
-   "eggs — 5",
-   "ladle of the egg-frying oil — 1",
-   "shallots, thinly sliced — 2-3",
-   "cloves garlic, thinly sliced — 2",
-   "blended chilli — 2 tbsp",
-   "tomato, diced — 1",
-   "chilli sauce — 3 tbsp",
-   "oyster sauce — 2 tbsp",
-   "tamarind juice — 1 tbsp",
-   "large onion, sliced into rings — 1"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 409,
-   "karbo": "40g",
-   "protein": "8g",
-   "lemak": "16g"
-  },
-  "calories": "≈ 409 kcal sehidangan",
-  "mood": [
-   "hungry"
   ],
   "ingredients": [],
   "emoji": "🎥"
