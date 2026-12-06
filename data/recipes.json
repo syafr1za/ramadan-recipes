@@ -1,5 +1,45 @@
 [
  {
+  "id": "yt_iw9g0hGO2O0",
+  "name": "Serunding Kelapa Ikan | Lauk Nasi Kerabu Che Nom",
+  "creator": "Che Nom",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=iw9g0hGO2O0",
+  "img": "https://i.ytimg.com/vi/iw9g0hGO2O0/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Nom di YouTube",
+  "category": "Nasi",
+  "summary": "Serunding Kelapa Ikan untuk nasi kerabu. Kelapa sangai sampai perang muda, tapi serunding siap kena masih lembap sikit.\n\n• 400 g ikan selayang\n• 2 keping asam gelugor\n• A…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Nasi",
+  "views": 4857,
+  "published": "2026-12-06",
+  "source": "Saluran YouTube Che Nom",
+  "ingredientList": [
+   "ikan selayang — 400 g",
+   "asam gelugor — 2 keping",
+   "Parutan isi daripada — 1 biji kelapa",
+   "serai — 3 batang",
+   "lengkuas — 1 inci",
+   "halia — 1 inci",
+   "bawang besar — 1 biji",
+   "Garam dan serbuk perasa — secukup rasa"
+  ],
+  "steps": [],
+  "nutrition": {
+   "kcal": 515,
+   "karbo": "41g",
+   "protein": "30g",
+   "lemak": "25g"
+  },
+  "calories": "≈ 515 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
   "id": "yt_3MdAHYQcV-A",
   "name": "Aiskrim Malaysia 3 Perisa | Satu Adunan, Tak Perlu Masak",
   "creator": "Che Nom",
@@ -232,43 +272,6 @@
   "emoji": "🎥"
  },
  {
-  "id": "yt__SSjg8AdOqA",
-  "name": "Nasi Kerabu Kelantan Lengkap Dengan Solok Lada, Kuah Tumis & Budu Masak",
-  "creator": "Che Nom",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=_SSjg8AdOqA",
-  "img": "https://i.ytimg.com/vi/_SSjg8AdOqA/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Nom di YouTube",
-  "category": "Nasi",
-  "summary": "Set Nasi Kerabu Kelantan Lengkap | Nasi Biru, Solok Lada, Kuah Tumis & Ikan Celup Tepung\n\nHai semua, Assalamualaikum.\n\nChe Nom kongsikan cara menyediakan Set Nasi Kerabu…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Nasi",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Nom",
-  "ingredientList": [],
-  "steps": [
-   "Nasi Kerabu / Nasi Biru",
-   "5 hingga 5 cawan air bunga telang",
-   "Serunding Kelapa Ikan",
-   "Ikan Celup Tepung",
-   "Ulam-ulaman dan Pelengkap"
-  ],
-  "nutrition": {
-   "kcal": 500,
-   "karbo": "40g",
-   "protein": "30g",
-   "lemak": "25g"
-  },
-  "calories": "≈ 500 kcal sehidangan",
-  "mood": [
-   "hungry"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
   "id": "yt_GAGPEZJYN64",
   "name": "Egg Tofu 🥚 With Mix Vegetable Soup Resepi Ringkas Dan Sihat",
   "creator": "Attien Home Cooking",
@@ -304,6 +307,43 @@
    "lemak": "16g"
   },
   "calories": "≈ 332 kcal sehidangan",
+  "mood": [
+   "hungry"
+  ],
+  "ingredients": [],
+  "emoji": "🎥"
+ },
+ {
+  "id": "yt__SSjg8AdOqA",
+  "name": "Nasi Kerabu Kelantan Lengkap Dengan Solok Lada, Kuah Tumis & Budu Masak",
+  "creator": "Che Nom",
+  "platform": "YouTube",
+  "url": "https://www.youtube.com/watch?v=_SSjg8AdOqA",
+  "img": "https://i.ytimg.com/vi/_SSjg8AdOqA/hqdefault.jpg",
+  "credit": "Thumbnail video: Che Nom di YouTube",
+  "category": "Nasi",
+  "summary": "Set Nasi Kerabu Kelantan Lengkap | Nasi Biru, Solok Lada, Kuah Tumis & Ikan Celup Tepung\n\nHai semua, Assalamualaikum.\n\nChe Nom kongsikan cara menyediakan Set Nasi Kerabu…",
+  "time": 30,
+  "difficulty": "Mudah",
+  "type": "Nasi",
+  "views": null,
+  "published": "",
+  "source": "Saluran YouTube Che Nom",
+  "ingredientList": [],
+  "steps": [
+   "Nasi Kerabu / Nasi Biru",
+   "5 hingga 5 cawan air bunga telang",
+   "Serunding Kelapa Ikan",
+   "Ikan Celup Tepung",
+   "Ulam-ulaman dan Pelengkap"
+  ],
+  "nutrition": {
+   "kcal": 500,
+   "karbo": "40g",
+   "protein": "30g",
+   "lemak": "25g"
+  },
+  "calories": "≈ 500 kcal sehidangan",
   "mood": [
    "hungry"
   ],
@@ -1313,55 +1353,6 @@
   "calories": "≈ 439 kcal sehidangan",
   "mood": [
    "hungry"
-  ],
-  "ingredients": [],
-  "emoji": "🎥"
- },
- {
-  "id": "yt_lK7MQP6XCPQ",
-  "name": "Mee Bandung Simple Tapi Padu, Kuah Pekat Pedas Berlemak",
-  "creator": "Che Nom",
-  "platform": "YouTube",
-  "url": "https://www.youtube.com/watch?v=lK7MQP6XCPQ",
-  "img": "https://i.ytimg.com/vi/lK7MQP6XCPQ/hqdefault.jpg",
-  "credit": "Thumbnail video: Che Nom di YouTube",
-  "category": "Mee & Pasta",
-  "summary": "Mee Bandung simple tapi padu, kuah pekat pedas berlemak dan cukup rasa. Resepi ni sesuai untuk makan satu keluarga, lengkap dengan daging, udang, telur, sawi dan kuah yan…",
-  "time": 30,
-  "difficulty": "Mudah",
-  "type": "Mee & Pasta",
-  "views": null,
-  "published": "",
-  "source": "Saluran YouTube Che Nom",
-  "ingredientList": [
-   "Serves — 5-6",
-   "tablespoons dried shrimp — 2",
-   "shallots — 6",
-   "cloves garlic — 4",
-   "inch galangal — 1",
-   "tablespoons blended chilli paste — 3-4",
-   "roasted peanuts, coarsely blended — 100g",
-   "s beef stock / beef cooking liquid — 6-7 cup",
-   "tablespoons sweet soy sauce — 2",
-   "tablespoons tomato sauce — 3",
-   "beef — 300g",
-   "beef stock cube — 1",
-   "tablespoons sugar — 1-2",
-   "prawns — 5-6",
-   "eggs — 5-6",
-   "et / 500g yellow noodles — 1 pack",
-   "https://www.youtube.com/channel/UCDBiRJtU — 16 xo86mgs1E8sUw/join"
-  ],
-  "steps": [],
-  "nutrition": {
-   "kcal": 309,
-   "karbo": "55g",
-   "protein": "9g",
-   "lemak": "15g"
-  },
-  "calories": "≈ 309 kcal sehidangan",
-  "mood": [
-   "light"
   ],
   "ingredients": [],
   "emoji": "🎥"
